@@ -7,6 +7,7 @@ It includes the full [OpenProposal 1.0](https://github.com/IABTechLab/OpenPropos
 | Part | Status |
 | :--- | :--- |
 | [OpenProposal 1.0](https://github.com/IABTechLab/OpenProposal) | Released |
+| [AAMP protocol](https://github.com/IABTechLab/AAMP/blob/main/spec/aamp-3.0.md) | Working draft |
 | [Buyer Passport](https://github.com/IABTechLab/buyer-passport) | Working draft |
 | [Proposal Store](https://github.com/IABTechLab/proposal-store) | Working draft towards RC1 |
 

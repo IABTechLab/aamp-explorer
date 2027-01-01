@@ -1,8 +1,16 @@
-# OpenProposal documentation site
+# AAMP Explorer
 
-The documentation site for the [OpenProposal](https://github.com/IABTechLab/OpenProposal) specification, version 1.0. It covers the object model, every field and who can change it, the channel profiles, the lifecycle of a deal, examples for each channel and what changed in 1.0.
+The website for [AAMP 3.0](https://github.com/IABTechLab/AAMP), IAB Tech Lab's Agentic Advertising Management Protocols. It shows how AI agents buy and sell advertising with Buyer Passport, OpenProposal and Proposal Store, for every channel, with quick starts and guides for builders.
 
-The site is built from the specification. Where the two differ, the specification wins.
+It includes the full [OpenProposal 1.0](https://github.com/IABTechLab/OpenProposal) documentation, which used to be a site of its own here.
+
+| Part | Status |
+| :--- | :--- |
+| [OpenProposal 1.0](https://github.com/IABTechLab/OpenProposal) | Released |
+| [Buyer Passport](https://github.com/IABTechLab/buyer-passport) | Working draft |
+| [Proposal Store](https://github.com/IABTechLab/proposal-store) | Working draft towards RC1 |
+
+Where the site and a specification differ, the specification wins.
 
 ## Viewing
 
@@ -10,7 +18,7 @@ Served with GitHub Pages from the root of `main`. To view locally, open `index.h
 
 ## Object model detail
 
-The detail drawer on the Object model page reads `spec-detail.js`, which is generated from the specification. Regenerate it when the specification changes:
+`spec-detail.js` is generated from the OpenProposal specification. Regenerate it when the specification changes:
 
 ```
 python3 tools/build-spec-detail.py path/to/openproposal-3.0.md > spec-detail.js
@@ -18,4 +26,4 @@ python3 tools/build-spec-detail.py path/to/openproposal-3.0.md > spec-detail.js
 
 ## Contributing
 
-Comments and changes to the specification go to [IABTechLab/OpenProposal](https://github.com/IABTechLab/OpenProposal). Fixes to the site itself can come here as a pull request.
+Comments and changes to a specification go to its own repository, linked above. Fixes to the site itself can come here as a pull request.
